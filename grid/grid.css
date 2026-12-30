@@ -1,0 +1,31 @@
+body
+{
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+}
+.container
+{
+    text-align: center;
+    width: 790px;
+    height: 700px;
+    background-color: white;
+}
+.grid
+{
+    margin: 20px;
+    display: grid;
+    grid-template-columns:2px 2px 2px;
+    column-gap: 250px;
+}
+.sub-grid
+{
+    width: 230px;
+    height:300px;
+    border: 2px solid black;
+}
+img
+{
+ width: 120px;
+ height: 85px;
+}

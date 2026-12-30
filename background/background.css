@@ -1,0 +1,50 @@
+body
+{
+    background-color: black;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.container
+{
+    background-color: #ffffff;
+    color: white;
+    width: 98%;
+    height: 560px;
+    text-align: center;
+    border-radius: 15px;
+}
+.first
+{
+    margin-top: 20px;
+    padding-top: 20px;
+    width: 90%;
+    height: 35%;
+    background-image: url(./asserts/back.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-bottom: 20px;
+}
+.sec
+{
+   padding-top:  20px;
+    width: 90%;
+    height: 50%;
+    background-color:  black;
+}
+h4
+{
+        text-decoration: underline;
+        letter-spacing: 7px;
+        word-spacing: 8px;
+        text-shadow: 0.5px 0.5px 0.5px;
+        font-family: 'Courier New', Courier, monospace;
+        font-size: medium;
+        font-style: italic;
+        color: rgb(215, 156, 229);
+}
+#under
+{
+    padding-left: 670px;
+}

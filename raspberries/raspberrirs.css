@@ -1,0 +1,37 @@
+body
+{
+    background-color: rgb(223, 204, 220);
+    align-items: center;
+    justify-content: center;
+}
+#header
+{
+    color: purple;
+    text-decoration: underline;
+    text-align: center;
+}
+#secheader
+{
+    color: purple;
+    letter-spacing: 5px;
+    text-align: center;
+}
+#sub
+{
+    color: purple;
+}
+input
+{
+    background-color: purple;
+    color: white;
+    border: 2px solid black;
+}
+.color
+{
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-top: 4px solid rgb(226, 182, 23);
+    border-bottom: 4px solid rgb(248, 9, 9);
+    border-left: 4px solid rgb(218, 8, 141);
+    border-right: 4px solid rgb(6, 174, 235);
+}

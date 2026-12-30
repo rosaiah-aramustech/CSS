@@ -1,0 +1,65 @@
+body
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+}
+.container
+{
+    background-color: white;
+    border-radius: 10px;
+    width: 1000px;
+    height: 550px;
+}
+.header
+{
+    width: 1000px;
+    background-color: rgb(71, 71, 242);
+    text-align: center;
+}
+#h2
+{
+    height: 30px;
+    text-decoration: overline;
+    background-color: rgb(241, 157, 47);
+    text-shadow: 1px 1px 1px ;
+
+}
+.bottom
+{
+    background-color: rgb(63, 63, 244);
+    text-align: center;
+}
+.content
+{
+    background-color: rgb(7, 251, 153);
+}
+.sub2
+{
+    margin-top: 10px;
+    margin-left: 20px;
+    width: 150px;
+    height: 150px;
+    border: 2px dotted black;
+    align-content: center;
+    padding-left: 40px;
+}
+.in
+{
+    width: 90px;
+    height: 90px;
+    border: 2px solid orangered;
+    text-align: center;
+    background-color: rgb(255, 174, 0);
+}
+.sub3
+{
+    background-color: rgb(57, 57, 254);
+    text-align: center;
+}
+#low
+{
+    padding-left: 20px;
+    background-color: red;
+}

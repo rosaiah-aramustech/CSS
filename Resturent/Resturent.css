@@ -1,0 +1,26 @@
+body
+{
+    display: flex;
+    background-color: black;
+    align-items: center;
+    justify-content: center;
+}
+.container
+{
+    display: flex;
+    flex-direction: row;
+    width: 750px;
+    height: 330px;
+    background-color: white;
+    border-radius: 10px;
+}
+img
+{
+    width: 220px;
+    height: 250px;
+    padding-right: 10px;
+}
+#space
+{
+    word-spacing: 18px;
+}
